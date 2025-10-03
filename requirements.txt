@@ -1,0 +1,5 @@
+numpy
+rti-connext
+rti_connext_activated-7.3.0.7-cp312-cp312-manylinux_2_27_x86_64.whl; sys_platform == "linux"
+dearpygui
+pillow
